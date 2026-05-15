@@ -1,6 +1,7 @@
 package br.com.jhonata.screenmatch.modelos;
 
-public class Serie {
+// extends é a palavra usada para herda as caracteristicas de uma classe maior. como usar: public class NomeDaSubClasse extends NomeDaSuperClasse
+public class Serie extends Titulo{
     private int temporadas;
     private int episodiosPorTemporada;
     private boolean ativo;

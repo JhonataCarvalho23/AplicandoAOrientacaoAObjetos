@@ -1,6 +1,6 @@
 package br.com.jhonata.screenmatch.modelos;
 
-public class Titulo {
+public class Titulo { // Super Classe
     private String nome;
     private int anoDeLancamento;
     private int duracaoEmMinutos;

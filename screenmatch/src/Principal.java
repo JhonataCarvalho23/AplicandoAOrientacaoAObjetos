@@ -1,4 +1,6 @@
 import br.com.jhonata.screenmatch.modelos.Filme;
+import br.com.jhonata.screenmatch.modelos.Serie;
+
 public class Principal {
 
     public static void main(String[] args) {
@@ -15,6 +17,14 @@ public class Principal {
         favorito.avalia(9);
 
         System.out.println("Média de avaliações do filme: " +favorito.pegaMedia());
+
+        Serie lost = new Serie();
+
+        lost.setNome("Lost");
+        lost.setAnoDeLancamento(2000);
+        lost.setTemporadas(10);
+        lost.setEpisodiosPorTemporada(10);
+        lost.exibeFichaTecnica();
     }
 
 }
