@@ -5,7 +5,7 @@ public class Serie extends Titulo{
     private int temporadas;
     private int episodiosPorTemporada;
     private boolean ativo;
-    private int minutosPorTemporadas;
+    private int minutosPorEpisodio;
 
     public int getTemporadas() {
         return temporadas;
@@ -15,12 +15,12 @@ public class Serie extends Titulo{
         this.temporadas = temporadas;
     }
 
-    public int getMinutosPorTemporadas() {
-        return minutosPorTemporadas;
+    public int getMinutosPorEpisodio() {
+        return minutosPorEpisodio;
     }
 
-    public void setMinutosPorTemporadas(int minutosPorTemporadas) {
-        this.minutosPorTemporadas = minutosPorTemporadas;
+    public void setMinutosPorEpisodio(int minutosPorEpisodio) {
+        this.minutosPorEpisodio = minutosPorEpisodio;
     }
 
     public boolean isAtivo() {
@@ -37,5 +37,10 @@ public class Serie extends Titulo{
 
     public void setEpisodiosPorTemporada(int episodiosPorTemporada) {
         this.episodiosPorTemporada = episodiosPorTemporada;
+    }
+
+    @Override
+    public int getDuracaoEmMinutos(){
+        return temporadas * episodiosPorTemporada * minutosPorEpisodio;
     }
 }
